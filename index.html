@@ -45,7 +45,7 @@ nav a:hover,nav a[aria-current]{background:var(--pink);color:var(--ink)}
 dialog{border:3px solid var(--ink);background:var(--card);color:var(--ink);padding:20px;width:min(760px,92vw);box-shadow:8px 8px 0 var(--rose)}
 dialog::backdrop{background:#4a1f48aa}
 dialog img,dialog video,dialog iframe{width:100%;display:block;border:0;margin-bottom:16px}dialog iframe{aspect-ratio:16/9}
-@media(max-width:800px){.hero,.about,.grid{grid-template-columns:1fr}.hero{min-height:0;padding-top:40px}nav a{padding:7px 10px;font-size:14px}}
+@media(max-width:800px){.hot{font-size:11px;padding:3px 6px}.hero,.about,.grid{grid-template-columns:1fr}.hero{min-height:0;padding-top:40px}nav a{padding:7px 10px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .xp{display:grid;gap:18px}
@@ -165,13 +165,18 @@ function draw(t){
  box(8,82,14,40,17,7,"#d8c5fb","#b9a0e8","#9d82d2");
  /* planta */
  box(140,12,0,14,14,16,"#fff7fb","#d9b3cb","#bb90ac");box(136,10,16,20,18,12,"#7fc99a","#5fae7d","#468f62");box(142,15,28,10,9,11,"#8fd6a9","#69bb89","#4f9b6d");
+ /* trofeo: experiencia y logros */
+ box(134,54,0,18,18,24,"#fff7fb","#d9b3cb","#bb90ac");box(138,58,24,10,10,3,"#6f3668","#4a1f48","#35132f");
+ box(141,61,27,4,4,8,"#ffd84d","#f2b705","#c99200");box(137,57,35,12,12,13,"#ffe680","#ffc61a","#d9a000");
+ box(137,54,39,3,3,7,"#ffd84d","#f2b705","#c99200");box(149,60,39,3,3,7,"#ffd84d","#f2b705","#c99200");
+ if(f){onR(141,52,3,3,"#fff",70.5)}
  /* gatito */
  const cat=(x,y,z,w,d,h)=>box(x,y,z,w,d,h,"#fff3e2","#ecd6bd","#d3b99d");
  cat(108,106,1,22,13,10);cat(124,108,9,12,12,11);cat(125,109,20,3,3,5);cat(132,109,20,3,3,5);cat(103,108,5+f*3,6,4,4);
  onR(127,14,2,2,"#4a1f48",120.2);onR(132,14,2,2,"#4a1f48",120.2);
 }
 draw(0);if(!still)setInterval(()=>draw(Date.now()),500);
-[["sobre-mi","Sobre mí",[0,47,106]],["portafolio","Portafolio",[68,16,88]],["contacto","Contacto",[134,0,52]]].forEach(([id,t,p])=>{const[x,y]=P(...p),a=document.createElement("a");a.className="hot";a.href="#"+id;a.textContent=t;a.style.left=x/3.6+"%";a.style.top=y/3.1+"%";$("room").appendChild(a)});
+[["sobre-mi","Sobre mí",[0,47,106]],["portafolio","Portafolio",[68,16,88]],["contacto","Contacto",[134,0,52]],["experiencia","Experiencia y logros",[143,63,64]]].forEach(([id,t,p])=>{const[x,y]=P(...p),a=document.createElement("a");a.className="hot";a.href="#"+id;a.textContent=t;a.style.left=x/3.6+"%";a.style.top=y/3.1+"%";$("room").appendChild(a)});
 
 /* proyectos */
 const grid=$("grid"),dlg=$("dlg");
