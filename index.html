@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#210c15">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
 <title>Alondra Rojas, Game Designer</title>
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fde8f1;--card:#fff7fb;--ink:#4a1f48;--rose:#c92f74;--pink:#f58ab8;--lila:#cdb7f4;--px:"Pixelify Sans",ui-monospace,monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;padding-bottom:90px}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px}
@@ -63,6 +65,18 @@ dialog img,dialog video,dialog iframe{width:100%;display:block;border:0;margin-b
 .extra li{border:2px solid var(--ink);background:var(--card);border-radius:99px;padding:5px 16px;font-weight:600}
 .links b i{display:inline-block;width:36px}.btn i{margin-right:8px}
 @media(max-width:800px){nav a[href="#inicio"]{display:none}nav a{padding:7px 6px;font-size:12px}}
+/* tema oscuro */
+:root{--bg:#210c15;--card:#251c21;--ink:#f4ccee;--rose:#ff80c0;--pink:#962c5c;--lila:#5b4681;color-scheme:dark}
+html{color-scheme:dark;background:var(--bg)}body{background:transparent}
+.btn,.xp details,.tools,.proj .img,dialog,.hot{border-color:#633a62}
+.btn{box-shadow:4px 4px 0 #653765}.btn:active{box-shadow:none}.btn:hover{background:#491c45}
+.hot{box-shadow:3px 3px 0 #a3195b}.hot:hover,.hot:focus-visible{background:#a3195b;color:#fff}
+.links,.links a{border-color:#633a62}
+.filters button,.extra li{border-color:#633a62}.filters button[aria-pressed=true]{background:#491c45;color:#fff}
+.medal{background:#371c00;border-color:#633a62}
+.tools li{background:#3a1b30}
+nav{background:#1f001f}nav a{color:#f8e4f5}nav a:hover,nav a[aria-current]{background:#5b001f;color:#fff}
+dialog::backdrop{background:#0d0308cc}
 </style></head><body>
 <canvas id="stars" aria-hidden="true"></canvas>
 <header class="hero" id="inicio">
